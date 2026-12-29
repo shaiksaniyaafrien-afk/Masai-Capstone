@@ -1,0 +1,10 @@
+# Generated data files (do not commit)
+orders_raw.csv
+ops.db
+test_questions.csv
+transcript_v0.md
+
+# Local caches
+__pycache__/
+*.pyc
+.DS_Store
